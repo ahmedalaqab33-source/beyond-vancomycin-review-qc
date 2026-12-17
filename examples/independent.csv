@@ -1,0 +1,3 @@
+pool,study,population,intervention,comparator,endpoint,window
+a,trial-x,group-1,alpha,standard,endpoint-a,visit-1
+a,trial-y,group-1,beta,standard,endpoint-a,visit-1
